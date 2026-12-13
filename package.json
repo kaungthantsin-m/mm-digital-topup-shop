@@ -1,0 +1,17 @@
+{
+  "name": "mm-digital-topup-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Digital goods shop for Myanmar (cleaned demo): MMQR checkout, three suppliers with an AI pack matcher, ledger wallet, agent pricing, referrals",
+  "main": "server.js",
+  "engines": { "node": ">=20.12" },
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node demo.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "express": "^4.21.2"
+  }
+}
